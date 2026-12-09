@@ -1,20 +1,20 @@
 {
-  "name": "bluetooth_auto_recovery",
-  "package": "bluetooth-auto-recovery",
-  "version": "1.0.0",
-  "title": "مكتبة bluetooth_auto_recovery — مكتبة bluetooth_auto_recovery للغة APL للغة APL",
-  "description": "مكتبة bluetooth_auto_recovery للغة APL. كلمات عربية للغة APL تلف حزمة bluetooth_auto_recovery.",
-  "entry": "bluetooth_auto_recovery_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bluetooth-auto-recovery"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bluetooth_auto_recovery"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bluetooth_auto_recovery"
+ "name": "bluetooth_auto_recovery",
+ "package": "bluetooth-auto-recovery",
+ "version": "1.0.0",
+ "title": "مكتبة bluetooth_auto_recovery للغة APL",
+ "description": "مكتبة bluetooth_auto_recovery للغة APL. كلمات عربية للغة APL تلف حزمة bluetooth_auto_recovery.",
+ "entry": "bluetooth_auto_recovery_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bluetooth-auto-recovery"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bluetooth_auto_recovery"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bluetooth_auto_recovery"
 }
